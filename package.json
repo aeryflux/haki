@@ -19,7 +19,7 @@
     "zustand": "^4.4.7"
   },
   "overrides": {
-    "dompurify": "^3.4.0"
+    "dompurify": "^3.4.10"
   },
   "devDependencies": {
     "@testing-library/jest-dom": "^6.1.0",
